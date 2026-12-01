@@ -18,4 +18,10 @@
 
 ## Tech Learning \[WriteUp/Blog]
 
-* [Secure File Transfer Over SCP](tech-learning-writeup-blog/secure-file-transfer-over-scp.md)
+## Tech
+
+* [Secure File Transfer Over SCP](tech/secure-file-transfer-over-scp.md)
+
+## CTF
+
+* [Steganography](ctf/steganography.md)
